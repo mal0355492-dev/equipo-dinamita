@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>EDUCACION AMBIENTAL</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reinicio general */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif; /* Fuente moderna */
+            display: flex;
+            min-height: 100vh;
+            background-color: #A7C7E7;
+        }
+
+        /* Barra lateral */
+        .sidebar {
+            width: 220px;
+            background: #2c3e50;
+            padding-top: 30px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 3px 0 10px rgba(0,0,0,0.2);
+        }
+
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar a:hover {
+            background-color: #34495e;
+            transform: translateX(5px);
+        }
+
+        /* Encabezado principal (Estilo adoptado del INGLES) */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 50px; /* Tamaño de fuente más grande */
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+
+        /* Contenido principal */
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content {
+            padding: 40px;
+            background-color: white;
+            margin: 30px auto;
+            max-width: 1000px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            animation: fadeIn 0.8s ease;
+            text-align: center;
+        }
+
+        /* Títulos de sección (Estilo adoptado del INGLES) */
+        h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+            color: #2c3e50;
+            text-align: center;
+            font-weight: 700;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        /* Texto de párrafos (Estilo adoptado del INGLES) */
+        p {
+            margin: 10px 0;
+            font-size: 18px;
+            color: black;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px gray;
+            text-align: center; /* Se mantiene centrado para los enlaces de visita */
+        }
+        
+        /* Estilo para imágenes (aplicado al código QR) */
+        img {
+            width: 200px; 
+            margin: 20px auto;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: box-shadow 0.3s ease;
+        }
+
+        img:hover {
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Animación */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <a href="INICIO.html">INICIO</a>
+        <a href="INFORMATICA.html">INFORMATICA</a>
+        <a href="MATEMATICAS.html">MATEMATICAS</a>
+        <a href="EDUCACION AMBIENTAL.html">EDUCACION AMBIENTAL</a>
+        <a href="EDUCACION FISICA.html">EDUCACION FISICA</a>
+        <a href="INGLES.html">INGLES</a>
+        <a href="ESPAÑOL.html">ESPAÑOL</a>
+        <a href="BIOLOGIA.html">BIOLOGIA</a>
+        <a href="SOCIALES.html">SOCIALES</a>
+    </div>
+
+    <div class="main-content">
+        <header>EDUCACION AMBIENTAL</header> <div class="content">
+
+            <h2>NOTICIERO - PALEOCLIMATOLOGIA</h2>
+            <p>Visita <a href="https://youtu.be/fIuTnRXvo8k?feature=shared" target="_blank">Ciencia del Pasado</a></p>
+
+            <hr style="border: 0; height: 1px; background-color: #ccc; margin: 30px 0;">
+
+
+
+            <h2>Escanea este codigo QR</h2>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.researchgate.net/profile/Angel-Rivera-Arrizabalaga/publication/42377186_Paleoclimatologia_y_cronologia_del_Wurm_reciente_un_intento_de_sintesis/links/53f4d8fa0cf2fceacc6eabd2/Paleoclimatologia-y-cronologia-del-Wuerm-reciente-un-intento-de-sintesis.pdf" alt="QR">
+
+
+
+            <hr style="border: 0; height: 1px; background-color: #ccc; margin: 30px 0;">
+
+
+
+
+            <h2>LA DENDROCRONOLOGIA</h2>
+           
+           <p>Visita<a href="///C:/Users/vmald/Downloads/Mapa%20Mental%20empresa%20moderno%20doodle%20corporativo%20rosa.pdf" target="_blank">Dencronologia</a></p>
+
+
+            <hr style="border: 0; height: 1px; background-color: #ccc; margin: 30px 0;">
+
+            <h2>TESTIGOS DE HIELO</h2>
+            <p>Visita <a href="C:\Users\vmald\Downloads\Trabajo de Laboratorio (1).pdf">Laboratorio</a></p>
+
+        </div>
+    </div>
+
+</body>
+</html>

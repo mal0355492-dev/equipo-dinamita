@@ -1,0 +1,275 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>EDUCACIÓN FÍSICA</title>
+  <style>
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      min-height: 100vh;
+      background-color: #A7C7E7;
+    }
+
+   /* Barra lateral */
+.sidebar {
+  width: 220px;
+  background: #2c3e50;
+  padding-top: 30px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.2);
+}
+
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: block;
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background-color: #34495e;
+      transform: translateX(5px);
+    }
+
+    /* Encabezado */
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+
+    /* Contenido principal */
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .content {
+      padding: 40px;
+      background-color: white;
+      margin: 30px auto;
+      max-width: 1000px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      animation: fadeIn 0.8s ease;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    h3 {
+      margin-top: 25px;
+      font-size: 24px;
+      color: #34495e;
+    }
+
+    ul {
+      list-style-type: disc;
+      text-align: left;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    li {
+      margin: 8px 0;
+      font-size: 18px;
+      color: #555;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 18px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Estilos de la tabla */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    th {
+      background-color: #2c3e50;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tr:hover {
+      background-color: #e6f0ff;
+    }
+
+    caption {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra lateral -->
+  <div class="sidebar">
+    <a href="INICIO.html">INICIO</a>
+    <a href="INFORMATICA.html">INFORMATICA</a>
+    <a href="MATEMATICAS.html">MATEMATICAS</a>
+    <a href="EDUCACION AMBIENTAL.html">EDUCACION AMBIENTAL</a>
+    <a href="EDUCACION FISICA.html">EDUCACION FISICA</a>
+    <a href="INGLES.html">INGLES</a>
+    <a href="ESPAÑOL.html">ESPAÑOL</a>
+    <a href="BIOLOGIA.html">BIOLOGIA</a>
+    <a href="SOCIALES.html">SOCIALES</a>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main-content">
+    <header>EDUCACION FISICA</header>
+    <div class="content">
+      <h2>Explicación de la actividad</h2>
+      <p>
+        Durante la clase de Educación Física utilizamos un tapabocas y una maleta con peso para aumentar el esfuerzo físico. 
+        El tapabocas limita un poco la entrada de aire, lo que ayuda a mejorar la resistencia respiratoria y el control de la respiración. 
+        La maleta con peso aumenta la carga del cuerpo, fortaleciendo los músculos y desarrollando la fuerza y la resistencia. 
+        Esta actividad nos permitió trabajar el cuerpo de manera más intensa y consciente, simulando condiciones de entrenamiento más exigentes.
+      </p>
+
+      <h3>Tapabocas (cubrir la cara)</h3>
+      <ul>
+        <li>Simula una menor entrada de oxígeno.</li>
+        <li>Mejora la resistencia cardiovascular al aumentar la dificultad respiratoria.</li>
+        <li>Fortalece los músculos respiratorios.</li>
+      </ul>
+
+      <h3>Maleta con peso</h3>
+      <ul>
+        <li>Entrenamiento de fuerza y resistencia muscular.</li>
+        <li>Fortalece piernas, espalda y abdomen.</li>
+        <li>Mejora la postura y coordinación.</li>
+      </ul>
+
+      <!-- Tabla de resultados -->
+      <table>
+        <caption>Resultados de la Actividad Física</caption>
+        <thead>
+          <tr>
+            <th>VARIABLES</th>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+            <th>6</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Frecuencia Cardiaca</td>
+            <td>82 ppm</td>
+            <td>98 ppm</td>
+            <td>105 ppm</td>
+            <td>95 ppm</td>
+            <td>93 ppm</td>
+            <td>97 ppm</td>
+          </tr>
+          <tr>
+            <td>Frecuencia Respiratoria</td>
+            <td>13</td>
+            <td>16</td>
+            <td>20</td>
+            <td>21</td>
+            <td>22</td>
+            <td>19</td>
+          </tr>
+          <tr>
+            <td>Temperatura Corporal</td>
+            <td>36.9</td>
+            <td>36.2</td>
+            <td>35.2</td>
+            <td>35.4</td>
+            <td>36.2</td>
+            <td>37.0</td>
+          </tr>
+          <tr>
+            <td>Dolor / Fatiga</td>
+            <td>2</td>
+            <td>4</td>
+            <td>7</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>Peso (kg)</td>
+            <td>43.0 kg</td>
+            <td>42.8 kg</td>
+            <td>42.5 kg</td>
+            <td>42.0 kg</td>
+            <td>42.0 kg</td>
+            <td>42.3 kg</td>
+          </tr>
+          <tr>
+            <td>Sudoración (leve, moderada)</td>
+            <td>Leve</td>
+            <td>Leve</td>
+            <td>Leve</td>
+            <td>Leve</td>
+            <td>Leve</td>
+            <td>Leve</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Nueva descripción añadida -->
+      <h3>Descripción de la tabla</h3>
+      <p>
+        La tabla presenta los resultados de una actividad física en seis registros. Se midieron varias variables como la frecuencia cardiaca, respiratoria, temperatura corporal, dolor o fatiga, peso y sudoración. 
+        Se observa que la frecuencia cardiaca y respiratoria aumentan con el ejercicio, mientras que la temperatura corporal presenta variaciones leves. 
+        El nivel de dolor o cansancio cambia entre los participantes, pero se mantiene dentro de lo esperado. 
+        El peso se mantiene con valores muy similares y la sudoración es leve en todos los casos, indicando una actividad moderada.
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>
